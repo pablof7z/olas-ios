@@ -1,7 +1,7 @@
 # Olas - Picture-First Decentralized Social Media
 
 <div align="center">
-  <img src="Resources/olas-icon.png" alt="Olas Logo" width="200"/>
+  <img src="olas-icon.png" alt="Olas Logo" width="200"/>
   
   [![Platform](https://img.shields.io/badge/platform-iOS%2017%2B-lightgrey)](https://developer.apple.com/ios/)
   [![Swift](https://img.shields.io/badge/Swift-5.9-orange)](https://swift.org)
